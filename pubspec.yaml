@@ -1,0 +1,31 @@
+name: gallery_app
+description: A professional gallery app using Flutter and Supabase
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Supabase for backend
+  supabase_flutter: ^2.12.2
+
+  # Image picker for selecting photos
+  image_picker: ^1.2.1
+
+  # Optional: for file paths if needed
+  path: ^1.8.3
+
+  # Optional: state management
+  provider: ^6.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.1
+
+flutter:
+  uses-material-design: true
